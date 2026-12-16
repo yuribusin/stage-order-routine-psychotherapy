@@ -1,0 +1,80 @@
+{
+  "seed": 20261216,
+  "software": {
+    "python": "3.13.18",
+    "numpy": "2.5.3"
+  },
+  "cases": 271,
+  "new_activations": 2510,
+  "exact_enumeration": {
+    "orders": 479001600,
+    "canonical_cost": 3.098406374501992,
+    "orders_lower_or_equal": 2024,
+    "orders_strictly_lower": 2004,
+    "p_exact": 4.225455614344503e-06,
+    "mean_cost": 4.333333333333333,
+    "relative_reduction": 0.28498314434569416,
+    "minimum_cost": 2.9737051792828684,
+    "orders_at_minimum": 2
+  },
+  "within_phase": {
+    "orders": 1728,
+    "canonical_rank": 11,
+    "p_exact": 0.00636574074074074,
+    "mean_cost": 3.501859229747676,
+    "minimum_cost": 3.053386454183267
+  },
+  "phase_order": {
+    "orders": 24,
+    "canonical_cost": 0.9617529880478087,
+    "orders_lower_or_equal": 2,
+    "p_exact": 0.08333333333333333,
+    "within_phase_share_of_new_activations": 0.2940239043824701
+  },
+  "new_activation_direction": {
+    "later": 1437,
+    "earlier": 1073,
+    "adjacent_next": 459,
+    "adjacent_previous": 292
+  },
+  "bootstrap": {
+    "replicates": 5000,
+    "case": {
+      "cost_ci95": [
+        2.894518655019164,
+        3.3046261304603775
+      ],
+      "cost_max": 3.4842573579739904,
+      "matched_rd_ci95": [
+        0.016768620056195963,
+        0.06689837100354075
+      ]
+    },
+    "therapist": {
+      "clusters": 26,
+      "cost_ci95": [
+        2.5923411108148864,
+        3.4115533708690666
+      ],
+      "cost_max": 3.784560143626571,
+      "share_cost_at_or_above_random_mean": 0.0,
+      "matched_rd_ci95": [
+        0.005320465842654011,
+        0.08844564186120932
+      ],
+      "share_rd_at_or_below_zero": 0.0112
+    }
+  },
+  "therapist_concentration": {
+    "therapists_with_pairs": 21,
+    "largest_share": 0.18790931989924434,
+    "top3_share": 0.4251889168765743,
+    "median_pairs": 57.0
+  },
+  "gender_by_case": {
+    "female": 82,
+    "male": 148,
+    "not recorded": 40,
+    "other": 1
+  }
+}
